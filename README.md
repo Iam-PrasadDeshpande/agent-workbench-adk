@@ -18,7 +18,7 @@ Download `workbench-adk-1.0.1.zip` from the [latest release](../../releases/late
 The kit is signed with a key held in AWS KMS. Compare the fingerprint above **with the one shown on the Workbench site** (the BYOA > Agent Development Kit page), not only with this page; two independent places make a swapped download detectable.
 
 ```
-unzip workbench-adk-1.0.1.zip -d workbench-adk
+unzip workbench-adk-1.0.1.zip
 node workbench-adk/bin/aw.mjs kit verify --require-production --expect-key 1998996cfe5dbacae4ff49cd79b12d39
 ```
 It must report that all files match the signed manifest, the signature status is `PRODUCTION_SIGNED`, and the signer is pinned. Also check the zip: `sha256sum workbench-adk-1.0.1.zip`.
